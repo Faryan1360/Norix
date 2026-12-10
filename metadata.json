@@ -1,0 +1,6 @@
+{
+  "name": "Norix",
+  "description": "Norix — Smart V2Ray and sing-box VPN & Telegram MTProto proxy manager with anti-DPI bypass, Kill Switch, and per-app split tunneling",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

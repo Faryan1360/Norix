@@ -1,0 +1,262 @@
+<resources>
+    <string name="app_name">Norix</string>
+    <string name="app_tagline">نوری به آزادی</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_connect">اتصال</string>
+    <string name="nav_configs">سرورها</string>
+    <string name="nav_proxies">پروکسی</string>
+    <string name="nav_split_tunnel">برنامه‌ها</string>
+    <string name="nav_settings">تنظیمات</string>
+
+    <!-- Common Actions & Labels -->
+    <string name="action_back">بازگشت</string>
+    <string name="action_close">بستن</string>
+    <string name="action_add">افزودن</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_apply">اعمال</string>
+    <string name="action_refresh">به‌روزرسانی</string>
+    <string name="action_refresh_all">به‌روزرسانی همه</string>
+    <string name="action_ping">تست پینگ</string>
+    <string name="action_copy">کپی</string>
+    <string name="label_selected">انتخاب‌شده</string>
+    <string name="label_verified">تأییدشده</string>
+    <string name="label_error_prefix">خطا: %1$s</string>
+    <string name="label_total_prefix">کل: %1$s</string>
+    <string name="label_optional_name">نام (اختیاری)</string>
+    <string name="label_unknown_ping">؟</string>
+
+    <!-- Connection States -->
+    <string name="status_connected">متصل و ایمن</string>
+    <string name="status_connecting">در حال برقراری تونل…</string>
+    <string name="status_disconnected">قطع شده</string>
+    <string name="status_error">خطای اتصال</string>
+    <string name="action_connect">اتصال به سپر</string>
+    <string name="action_disconnect">قطع اتصال</string>
+
+    <!-- Home Screen -->
+    <string name="label_active_server">سرور فعال</string>
+    <string name="label_no_server_selected">هنوز سروری انتخاب نشده است</string>
+    <string name="hint_select_or_fetch">از بخش سرورها کانفیگ دریافت یا اضافه کنید</string>
+    <string name="label_download_speed">سرعت دریافت</string>
+    <string name="label_upload_speed">سرعت ارسال</string>
+    <string name="label_total_traffic">حجم مصرفی جلسه</string>
+    <string name="label_uptime">مدت اتصال</string>
+    <string name="label_kill_switch">کلید قطع اضطراری (Kill Switch)</string>
+    <string name="desc_kill_switch_short">جلوگیری از نشت ترافیک هنگام قطعی تونل</string>
+    <string name="label_routing_mode">حالت مسیریابی</string>
+    <string name="label_tun_core">هسته شبکه TUN + DNS محافظت‌شده</string>
+    <string name="home_logs_desc">لاگ و دیباگ</string>
+    <string name="home_http_204_result">کیفیت واقعی (204): %1$dms</string>
+    <string name="home_http_204_prompt">تست کیفیت اتصال (204)</string>
+    <string name="home_subscriptions">اشتراک‌ها</string>
+    <string name="home_kill_switch_short">Kill Switch</string>
+    <string name="home_fetching_servers">در حال دریافت کانفیگ‌های رایگان…</string>
+    <string name="home_please_wait">لطفاً چند لحظه صبر کنید</string>
+    <string name="home_action_fetch">دریافت</string>
+    <string name="home_action_select">انتخاب</string>
+    <string name="sheet_configs_count">کانفیگ‌ها (%1$d)</string>
+    <string name="sheet_manage_all">مدیریت همه</string>
+    <string name="lang_switch_short">EN</string>
+    <string name="lang_switch_desc">تغییر زبان برنامه</string>
+
+    <!-- Configs & Subscriptions -->
+    <string name="title_configs">سرورها</string>
+    <string name="action_fetch_sources">به‌روزرسانی منابع</string>
+    <string name="action_test_all">تست پینگ همه</string>
+    <string name="action_add_config">افزودن کانفیگ</string>
+    <string name="action_add_manual">افزودن دستی</string>
+    <string name="action_clear_filters">حذف فیلترها</string>
+    <string name="label_subscription_sources">منابع به‌روزرسانی خودکار</string>
+    <string name="filter_all">همه</string>
+    <string name="filter_starred">ستاره‌دار</string>
+    <string name="empty_configs_title">لیست سرورها خالی است</string>
+    <string name="empty_configs_body">برای دریافت خودکار کانفیگ‌های رایگان از مخازن معتبر دکمه به‌روزرسانی منابع را بزنید یا کانفیگ خود را وارد کنید.</string>
+    <string name="configs_fetching_title">در حال دریافت و بررسی کانفیگ‌ها…</string>
+    <string name="configs_fetching_desc">منابع اشتراک به‌صورت خودکار بررسی و اعتبارسنجی می‌شوند.</string>
+    <string name="configs_filter_empty_title">هیچ کانفیگی با فیلتر انتخاب‌شده یافت نشد</string>
+    <string name="configs_filter_empty_total">تعداد کل سرورهای ذخیره‌شده: %1$d</string>
+    <string name="source_config_count">%1$d کانفیگ • %2$s</string>
+    <string name="source_refresh_desc">به‌روزرسانی منبع</string>
+    <string name="source_delete_desc">حذف منبع</string>
+    <string name="config_favorite_desc">نشان‌کردن</string>
+    <string name="config_inspect_desc">مشاهده جزئیات</string>
+    <string name="config_delete_desc">حذف کانفیگ</string>
+    <string name="dialog_add_config_title">افزودن کانفیگ یا اشتراک</string>
+    <string name="label_config_or_sub">کانفیگ یا لینک اشتراک</string>
+    <string name="label_sub_name_optional">نام منبع اشتراک (اختیاری)</string>
+    <string name="hint_paste_config">لینک vless://، vmess://، trojan://، hy2://، JSON sing-box، اشتراک https:// یا آیدی تلگرام @FreakConfig را وارد کنید</string>
+    <string name="action_validate_and_save">اعتبارسنجی و ذخیره</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="inspect_protocol">پروتکل: %1$s (%2$s / %3$s)</string>
+    <string name="inspect_server">سرور: %1$s:%2$d</string>
+    <string name="inspect_source">منبع: %1$s</string>
+    <string name="inspect_status">وضعیت بررسی: %1$s</string>
+
+    <!-- Subscriptions Screen -->
+    <string name="title_subscriptions">اشتراک‌ها</string>
+    <string name="empty_subscriptions">هیچ اشتراکی اضافه نشده است</string>
+    <string name="action_add_subscription">افزودن اشتراک</string>
+    <string name="dialog_add_sub_title">افزودن اشتراک جدید</string>
+    <string name="label_sub_name_example">نام (مثلاً: سرورهای شخصی)</string>
+    <string name="label_sub_url_or_tg">لینک اشتراک یا کانال تلگرام</string>
+    <string name="dialog_delete_sub_title">حذف اشتراک؟</string>
+    <string name="dialog_delete_sub_body">اشتراک «%1$s» و کانفیگ‌های آن حذف می‌شوند. این کار قابل بازگشت نیست.</string>
+    <string name="sub_not_updated_yet">هنوز به‌روزرسانی نشده</string>
+    <string name="sub_last_updated">آخرین به‌روزرسانی: %1$s</string>
+    <string name="sub_configs_chip">%1$d کانفیگ</string>
+    <string name="time_just_now">همین حالا</string>
+    <string name="time_mins_ago">%1$d دقیقه پیش</string>
+    <string name="time_hours_ago">%1$d ساعت پیش</string>
+    <string name="time_days_ago">%1$d روز پیش</string>
+
+    <!-- Proxies Screen -->
+    <string name="title_proxies">پروکسی‌های تلگرام</string>
+    <string name="action_refresh_proxies">به‌روزرسانی پروکسی‌ها</string>
+    <string name="proxy_notice_banner">بخش اختصاصی پروکسی MTProto و SOCKS5 تلگرام (جدا از فیلترشکن). منابع بدون نیاز به VPN به صورت خودکار و بدون فیلترشکن دریافت می‌شوند. برای اتصال، دکمه «اتصال در تلگرام» را بزنید.</string>
+    <string name="action_fetch_proxies">دریافت پروکسی‌ها</string>
+    <string name="label_proxy_sources_count">منابع و کانال‌های پروکسی (%1$d)</string>
+    <string name="empty_proxies_title">لیست پروکسی‌های تلگرام خالی است</string>
+    <string name="empty_proxies_body">دکمه «دریافت پروکسی‌ها» را بزنید تا پروکسی‌های امن و بدون نیاز به VPN (و کانال‌های @ProxyMTProto، @iRoProxy و @HiProxy) بارگذاری شوند.</string>
+    <string name="action_connect_telegram">اتصال در تلگرام</string>
+    <string name="toast_telegram_not_installed">تلگرام نصب نیست؛ لینک پروکسی کپی شد.</string>
+    <string name="toast_proxy_copied">لینک پروکسی کپی شد</string>
+    <string name="proxy_source_count">%1$d پروکسی • %2$s</string>
+    <string name="proxy_add_desc">افزودن پروکسی یا منبع تلگرام</string>
+    <string name="dialog_add_proxy_title">افزودن پروکسی یا منبع</string>
+    <string name="label_proxy_input">لینک پروکسی، لینک ساب یا آیدی کانال</string>
+    <string name="placeholder_proxy_input">@ProxyMTProto یا https://... یا tg://proxy?...</string>
+    <string name="proxy_badge_no_vpn">بدون نیاز به VPN</string>
+    <string name="proxy_badge_needs_vpn">کانال تلگرام</string>
+
+    <!-- Split Tunneling -->
+    <string name="title_split_tunnel">تونل اختصاصی برنامه‌ها</string>
+    <string name="hint_search_apps">جستجوی نام برنامه یا پکیج…</string>
+    <string name="label_selected_apps_count">%1$d برنامه انتخاب شده</string>
+    <string name="action_clear_selection">پاک کردن انتخاب‌ها</string>
+    <string name="split_allowlist_warning">توجه: در حالت «فقط اینها»، ممکن است اپ‌های سیستمی مانند Play Services و اعلان‌ها مسدود شوند. برای کارکرد صحیح بانک‌ها و اعلان‌ها، حالت «بجز اینها» پیشنهاد می‌شود.</string>
+    <string name="split_disabled_hint">برای فعال‌سازی تونل اختصاصی، یکی از حالت‌های «فقط اینها» یا «بجز اینها» را انتخاب کنید</string>
+    <string name="split_no_matching_apps">برنامه‌ای با این مشخصات یافت نشد</string>
+
+    <!-- Settings & Logs -->
+    <string name="title_settings">تنظیمات و گزارش هسته</string>
+    <string name="section_language">زبان برنامه / App Language</string>
+    <string name="desc_language">زبان انگلیسی (چپ‌به‌راست) یا فارسی (راست‌به‌چپ) را انتخاب کنید</string>
+    <string name="lang_persian">فارسی (FA)</string>
+    <string name="lang_english">English (EN)</string>
+    <string name="section_security">امنیت و محافظت تونل</string>
+    <string name="action_open_system_vpn">تنظیمات Always-on و Kill Switch سیستم</string>
+    <string name="desc_system_vpn">برای مسدودسازی کامل اینترنت در سطح سیستم‌عامل، گزینه «مسدود کردن اتصالات بدون VPN» را در تنظیمات اندروید فعال کنید.</string>
+    <string name="section_dns">تنظیمات DNS امن</string>
+    <string name="label_custom_dns">آدرس DNS سفارشی</string>
+    <string name="setting_auto_update">به‌روزرسانی خودکار منابع (هر ۱۵ دقیقه)</string>
+    <string name="setting_dark_theme">پوسته تاریک (Norix)</string>
+    <string name="section_logs">گزارش زنده سرویس و خطاها</string>
+    <string name="action_full_view">نمای کامل</string>
+    <string name="action_clear_logs">پاک کردن گزارش</string>
+    <string name="empty_logs_short">هنوز رویدادی ثبت نشده است.</string>
+    <string name="title_logs_count">لاگ / دیباگ (%1$d)</string>
+    <string name="toast_logs_copied">لاگ‌ها کپی شدند</string>
+    <string name="empty_logs">لاگی ثبت نشده است</string>
+    <string name="action_share_report">ارسال گزارش</string>
+    <string name="share_report_chooser_title">ارسال گزارش خطای Norix</string>
+    <string name="diagnostic_report_banner">اگر مشکلی پیش آمد، با دکمه «ارسال گزارش» اطلاعات دستگاه و لاگ‌های ایمن‌سازی‌شده را برای بررسی بفرستید.</string>
+
+    <!-- Kill Switch Screen -->
+    <string name="title_kill_switch">تنظیمات قطع‌کن اضطراری</string>
+    <string name="desc_kill_switch_main">در صورت قطع اتصال VPN، اینترنت دستگاه مسدود می‌شود تا اطلاعات شما لو نرود</string>
+    <string name="ks_public_wifi_title">مسدودسازی در شبکه‌های عمومی</string>
+    <string name="ks_public_wifi_desc">در صورت اتصال به Wi-Fi عمومی و قطعی VPN، ترافیک مسدود می‌شود</string>
+    <string name="ks_notify_title">نمایش اعلان هنگام فعال‌سازی</string>
+    <string name="ks_notify_desc">هنگام فعال‌شدن محافظت Kill Switch به شما اطلاع داده می‌شود</string>
+    <string name="ks_reconnect_title">اتصال مجدد خودکار</string>
+    <string name="ks_reconnect_desc">بلافاصله بعد از قطعی، تلاش می‌کند به کانفیگ معتبر دیگری وصل شود</string>
+    <string name="ks_boot_title">فعالسازی هنگام روشن شدن گوشی</string>
+    <string name="ks_boot_desc">Kill Switch به‌صورت خودکار همراه با بوت سیستم فعال می‌شود</string>
+    <string name="ks_warning_banner">توجه: وقتی Kill Switch فعال است، اگر VPN قطع شود دسترسی شما به اینترنت (حتی بانک‌ها) قطع می‌شود. برای رفع، باید VPN را دوباره وصل کنید یا این گزینه را خاموش کنید.</string>
+    <string name="label_warning">هشدار</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">وضعیت اتصال Norix</string>
+    <string name="notif_channel_desc">نمایش وضعیت تونل VPN، آمار ترافیک و دکمه قطع اتصال</string>
+    <string name="notif_title_active">سپر Norix فعال است</string>
+    <string name="notif_action_stop">قطع اتصال</string>
+    <string name="notif_ks_alert_title">هشدار Kill Switch در Norix</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="tile_label">Norix VPN</string>
+
+    <!-- Exit IP & Real URL-Test -->
+    <string name="home_exit_ip_badge">خروجی: %1$s • %2$s</string>
+    <string name="action_real_url_test">تست واقعی (204)</string>
+
+    <!-- QR Scanner & Sharing -->
+    <string name="action_scan_qr">اسکن QR</string>
+    <string name="action_pick_qr_gallery">انتخاب از گالری</string>
+    <string name="qr_scanner_title">اسکن QR کانفیگ یا اشتراک</string>
+    <string name="qr_scanner_hint">دوربین را مقابل کد QR کانفیگ یا لینک اشتراک بگیرید</string>
+    <string name="qr_permission_required">برای اسکن مستقیم بارکد به دسترسی دوربین نیاز است. همچنین می‌توانید عکس QR را از گالری انتخاب کنید.</string>
+    <string name="action_grant_camera">اجازه دسترسی دوربین</string>
+    <string name="qr_toggle_flash">تغییر وضعیت فلش</string>
+    <string name="qr_not_found_image">کد QR معتبری در تصویر انتخاب‌شده یافت نشد.</string>
+    <string name="toast_config_copied">لینک کانفیگ کپی شد</string>
+    <string name="inspect_qr_hint">برای انتقال به دستگاه دیگر این QR را اسکن کنید</string>
+
+    <!-- Anti-DPI, Rule-Sets, Cloudflare Scanner & WARP -->
+    <string name="section_anti_dpi">ضد فیلترینگ و ابزارهای کلودفلر</string>
+    <string name="label_fragment_profile">پروفایل قطعه قطعه کردن TLS</string>
+    <string name="desc_fragment_profile">شکستن بسته‌های ClientHello برای عبور از فیلترینگ SNI</string>
+    <string name="fragment_off">خاموش</string>
+    <string name="fragment_balanced">متعادل</string>
+    <string name="fragment_aggressive">تهاجمی</string>
+    <string name="label_iran_rulesets">قوانین GeoIP و GeoSite ایران</string>
+    <string name="desc_iran_rulesets">قوانین باینری دقیق برای عبور مستقیم بانک‌ها و اپ‌های ایرانی</string>
+    <string name="rulesets_ready_status">نصب‌شده: geoip-ir (%1$d KB)، geosite-ir (%2$d KB)</string>
+    <string name="rulesets_not_installed">فایل قوانین .srs هنوز دانلود نشده (لیست داخلی فعال است)</string>
+    <string name="action_update_rules">به‌روزرسانی قوانین</string>
+    <string name="label_cf_clean_ip">آی‌پی تمیز کلودفلر (جایگزین)</string>
+    <string name="hint_cf_clean_ip">آی‌پی اختیاری (مثل 104.16.x.x) برای کانفیگ‌های WS/gRPC TLS</string>
+    <string name="action_scan_cf_ips">اسکن آی‌پی تمیز</string>
+    <string name="action_clear">پاک کردن</string>
+    <string name="cf_scanner_title">اسکنر آی‌پی تمیز کلودفلر</string>
+    <string name="cf_scanning_progress">در حال تست لبه‌های کلودفلر (%1$d از %2$d)…</string>
+    <string name="cf_scan_empty">آی‌پی سالمی در این شبکه یافت نشد.</string>
+    <string name="cf_colo_label">دیتاسنتر: %1$s</string>
+    <string name="label_warp_title">ساخت WARP رایگان و زنجیره ترافیک</string>
+    <string name="action_generate_warp">ساخت WARP رایگان</string>
+    <string name="label_warp_chain">عبور ترافیک از زنجیره WARP</string>
+    <string name="desc_warp_chain">مسیر Proxy -> WARP -> اینترنت برای آی‌پی خروجی تمیز کلودفلر</string>
+    <string name="desc_warp_chain_need_wg">ابتدا یک پروفایل WARP رایگان بسازید یا کانفیگ WireGuard اضافه کنید</string>
+
+    <!-- App Updates (In-App Checker) -->
+    <string name="section_app_updates">به‌روزرسانی برنامه</string>
+    <string name="label_current_version">نسخه فعلی: v%1$s (ساخت %2$d)</string>
+    <string name="desc_app_updates">بررسی خودکار فایل version.json در گیت‌هاب یا jsDelivr (به‌صورت مستقیم و با تونل VPN) و نمایش پیام آپدیت به کاربران.</string>
+    <string name="label_update_manifest_url">لینک فایل آپدیت (version.json)</string>
+    <string name="hint_update_manifest_url">https://raw.githubusercontent.com/USER/REPO/main/version.json</string>
+    <string name="action_save_update_url">ذخیره لینک</string>
+    <string name="action_check_updates">بررسی آپدیت</string>
+    <string name="action_copy_version_json">کپی قالب version.json</string>
+    <string name="toast_version_json_copied">قالب version.json کپی شد</string>
+    <string name="update_dialog_title">نسخه جدید در دسترس است</string>
+    <string name="update_version_comparison">v%1$s (%2$d) ← v%3$s (%4$d)</string>
+    <string name="update_changelog_label">تغییرات نسخه جدید</string>
+    <string name="action_download_update">دانلود آپدیت</string>
+    <string name="action_skip_version">رد کردن</string>
+    <string name="action_later">بعداً</string>
+
+    <!-- Hidden Managed Feed (Model 1) -->
+    <string name="section_managed_feed">فید مخفی مدیریت‌شده (مدل ۱)</string>
+    <string name="desc_managed_feed">کانفیگ‌های سالم ربات تلگرام سرور شما را در لایه زیرین و پنهان همگام‌سازی می‌کند؛ بدون نمایش لینک‌ها، آدرس سرورها یا اطلاعات تلگرام.</string>
+    <string name="label_managed_feed_url">لینک فید مدیریت‌شده (managed_configs.json)</string>
+    <string name="hint_managed_feed_url">https://raw.githubusercontent.com/USER/REPO/main/managed-feed/managed_configs.json</string>
+    <string name="label_managed_feed_key">کلید رمزگشایی (اختیاری)</string>
+    <string name="hint_managed_feed_key">مطابق MANAGED_FEED_KEY در صورت فعال‌سازی</string>
+    <string name="action_sync_managed_feed">ذخیره و همگام‌سازی</string>
+    <string name="managed_cloud_title">سپر ابری هوشمند Norix</string>
+    <string name="managed_cloud_subtitle">مسیر محافظت‌شده در لایه زیرین</string>
+
+    <!-- Errors & Permissions -->
+    <string name="err_vpn_permission_denied">مجوز ایجاد تونل VPN توسط کاربر رد شد.</string>
+    <string name="err_no_valid_config">ابتدا یک کانفیگ معتبر انتخاب کنید.</string>
+</resources>

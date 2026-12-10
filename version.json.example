@@ -1,0 +1,8 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "downloadUrl": "https://github.com/YOUR_GITHUB_USER/YOUR_REPO/releases/latest",
+  "changelog": "• Improved TUIC & sing-box stability\n• Updated Iran GeoIP/GeoSite rules",
+  "changelogFa": "• بهبود پایداری TUIC و sing-box\n• به‌روزرسانی قوانین GeoIP و GeoSite ایران",
+  "mandatory": false
+}

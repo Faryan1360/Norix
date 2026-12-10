@@ -1,0 +1,41 @@
+name: Norix Managed Bot Sync
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-managed-configs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install cryptography for AES-256-GCM feed encryption
+        run: pip install --no-cache-dir cryptography
+
+      - name: Collect, verify, and publish healthy configs
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ADMIN_TELEGRAM_ID: ${{ secrets.ADMIN_TELEGRAM_ID }}
+          MANAGED_FEED_KEY: ${{ secrets.MANAGED_FEED_KEY }}
+        run: python3 managed-bot/bot_collector.py
+
+      - name: Commit updated managed feed
+        run: |
+          git config user.name "norix-managed-bot"
+          git config user.email "norix-managed-bot@users.noreply.github.com"
+          git add managed-feed/managed_configs.json managed-bot/.bot_offset 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: sync verified managed VPN configs"
+            git push
+          fi

@@ -1,0 +1,262 @@
+<resources>
+    <string name="app_name">Norix</string>
+    <string name="app_tagline">Light to Freedom</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_connect">Connect</string>
+    <string name="nav_configs">Servers</string>
+    <string name="nav_proxies">Proxies</string>
+    <string name="nav_split_tunnel">Apps</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common Actions & Labels -->
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_add">Add</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_refresh_all">Refresh all</string>
+    <string name="action_ping">Ping test</string>
+    <string name="action_copy">Copy</string>
+    <string name="label_selected">Selected</string>
+    <string name="label_verified">Verified</string>
+    <string name="label_error_prefix">Error: %1$s</string>
+    <string name="label_total_prefix">Total: %1$s</string>
+    <string name="label_optional_name">Name (optional)</string>
+    <string name="label_unknown_ping">\?</string>
+
+    <!-- Connection States -->
+    <string name="status_connected">Connected &amp; Secure</string>
+    <string name="status_connecting">Establishing tunnel…</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_error">Connection Error</string>
+    <string name="action_connect">Connect Shield</string>
+    <string name="action_disconnect">Disconnect</string>
+
+    <!-- Home Screen -->
+    <string name="label_active_server">Active Server</string>
+    <string name="label_no_server_selected">No server selected yet</string>
+    <string name="hint_select_or_fetch">Fetch or add a config from the Servers tab</string>
+    <string name="label_download_speed">Download</string>
+    <string name="label_upload_speed">Upload</string>
+    <string name="label_total_traffic">Session Traffic</string>
+    <string name="label_uptime">Connected Time</string>
+    <string name="label_kill_switch">Kill Switch</string>
+    <string name="desc_kill_switch_short">Block traffic leaks if tunnel drops</string>
+    <string name="label_routing_mode">Routing Mode</string>
+    <string name="label_tun_core">TUN Core + Protected DNS</string>
+    <string name="home_logs_desc">Logs &amp; Debug</string>
+    <string name="home_http_204_result">Real Ping (204): %1$dms</string>
+    <string name="home_http_204_prompt">Test Tunnel (204)</string>
+    <string name="home_subscriptions">Subscriptions</string>
+    <string name="home_kill_switch_short">Kill Switch</string>
+    <string name="home_fetching_servers">Fetching free configs…</string>
+    <string name="home_please_wait">Please wait a moment</string>
+    <string name="home_action_fetch">Fetch</string>
+    <string name="home_action_select">Select</string>
+    <string name="sheet_configs_count">Configs (%1$d)</string>
+    <string name="sheet_manage_all">Manage all</string>
+    <string name="lang_switch_short">فا</string>
+    <string name="lang_switch_desc">Switch app language</string>
+
+    <!-- Configs & Subscriptions -->
+    <string name="title_configs">Servers</string>
+    <string name="action_fetch_sources">Update Sources</string>
+    <string name="action_test_all">Ping All</string>
+    <string name="action_add_config">Add Config</string>
+    <string name="action_add_manual">Add Manually</string>
+    <string name="action_clear_filters">Clear Filters</string>
+    <string name="label_subscription_sources">Auto-Update Sources</string>
+    <string name="filter_all">All</string>
+    <string name="filter_starred">Starred</string>
+    <string name="empty_configs_title">Server list is empty</string>
+    <string name="empty_configs_body">Tap Update Sources to fetch free configs from trusted repositories, or add your own config manually.</string>
+    <string name="configs_fetching_title">Fetching and validating configs…</string>
+    <string name="configs_fetching_desc">Subscription feeds are checked and validated automatically.</string>
+    <string name="configs_filter_empty_title">No configs match the selected filter</string>
+    <string name="configs_filter_empty_total">Total saved servers: %1$d</string>
+    <string name="source_config_count">%1$d configs • %2$s</string>
+    <string name="source_refresh_desc">Refresh source</string>
+    <string name="source_delete_desc">Delete source</string>
+    <string name="config_favorite_desc">Toggle favorite</string>
+    <string name="config_inspect_desc">Inspect details</string>
+    <string name="config_delete_desc">Delete config</string>
+    <string name="dialog_add_config_title">Add Config or Subscription</string>
+    <string name="label_config_or_sub">Config or Subscription Link</string>
+    <string name="label_sub_name_optional">Source name (optional)</string>
+    <string name="hint_paste_config">Paste vless://, vmess://, trojan://, hy2://, sing-box JSON, https:// sub, or @FreakConfig</string>
+    <string name="action_validate_and_save">Validate &amp; Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="inspect_protocol">Protocol: %1$s (%2$s / %3$s)</string>
+    <string name="inspect_server">Server: %1$s:%2$d</string>
+    <string name="inspect_source">Source: %1$s</string>
+    <string name="inspect_status">Validation: %1$s</string>
+
+    <!-- Subscriptions Screen -->
+    <string name="title_subscriptions">Subscriptions</string>
+    <string name="empty_subscriptions">No subscriptions added</string>
+    <string name="action_add_subscription">Add Subscription</string>
+    <string name="dialog_add_sub_title">Add New Subscription</string>
+    <string name="label_sub_name_example">Name (e.g. Personal Servers)</string>
+    <string name="label_sub_url_or_tg">Subscription URL or Telegram channel</string>
+    <string name="dialog_delete_sub_title">Delete subscription?</string>
+    <string name="dialog_delete_sub_body">Subscription "%1$s" and all of its configs will be deleted. This cannot be undone.</string>
+    <string name="sub_not_updated_yet">Not updated yet</string>
+    <string name="sub_last_updated">Last updated: %1$s</string>
+    <string name="sub_configs_chip">%1$d configs</string>
+    <string name="time_just_now">Just now</string>
+    <string name="time_mins_ago">%1$dm ago</string>
+    <string name="time_hours_ago">%1$dh ago</string>
+    <string name="time_days_ago">%1$dd ago</string>
+
+    <!-- Proxies Screen -->
+    <string name="title_proxies">Telegram Proxies</string>
+    <string name="action_refresh_proxies">Refresh proxies</string>
+    <string name="proxy_notice_banner">Dedicated Telegram MTProto &amp; SOCKS5 proxy section (separate from VPN configs). Direct sources work without turning on a VPN. Tap "Connect in Telegram" to apply.</string>
+    <string name="action_fetch_proxies">Fetch Proxies</string>
+    <string name="label_proxy_sources_count">Proxy Sources &amp; Channels (%1$d)</string>
+    <string name="empty_proxies_title">Telegram proxy list is empty</string>
+    <string name="empty_proxies_body">Tap "Fetch Proxies" to load verified no-VPN MTProto feeds as well as @ProxyMTProto, @iRoProxy, and @HiProxy.</string>
+    <string name="action_connect_telegram">Connect in Telegram</string>
+    <string name="toast_telegram_not_installed">Telegram is not installed; proxy link copied.</string>
+    <string name="toast_proxy_copied">Proxy link copied</string>
+    <string name="proxy_source_count">%1$d proxies • %2$s</string>
+    <string name="proxy_add_desc">Add proxy or source</string>
+    <string name="dialog_add_proxy_title">Add Proxy or Source</string>
+    <string name="label_proxy_input">Proxy link, sub URL, or channel handle</string>
+    <string name="placeholder_proxy_input">@ProxyMTProto or https://... or tg://proxy?...</string>
+    <string name="proxy_badge_no_vpn">No VPN needed</string>
+    <string name="proxy_badge_needs_vpn">Telegram channel</string>
+
+    <!-- Split Tunneling -->
+    <string name="title_split_tunnel">App Split Tunneling</string>
+    <string name="hint_search_apps">Search app name or package…</string>
+    <string name="label_selected_apps_count">%1$d apps selected</string>
+    <string name="action_clear_selection">Clear selection</string>
+    <string name="split_allowlist_warning">Note: In Allow-list mode, system apps like Google Play Services and push notifications may be blocked. Exclude mode is recommended for banking apps and notifications.</string>
+    <string name="split_disabled_hint">Choose "Allow" or "Bypass" above to configure per-app split tunneling</string>
+    <string name="split_no_matching_apps">No apps match your search</string>
+
+    <!-- Settings & Logs -->
+    <string name="title_settings">Settings &amp; Core Logs</string>
+    <string name="section_language">App Language / زبان برنامه</string>
+    <string name="desc_language">Choose English (LTR) or Persian (RTL)</string>
+    <string name="lang_persian">فارسی (FA)</string>
+    <string name="lang_english">English (EN)</string>
+    <string name="section_security">Tunnel Security &amp; Protection</string>
+    <string name="action_open_system_vpn">System Always-on &amp; Kill Switch Settings</string>
+    <string name="desc_system_vpn">To enforce OS-level internet blocking, enable "Block connections without VPN" in Android VPN settings.</string>
+    <string name="section_dns">Secure DNS Settings</string>
+    <string name="label_custom_dns">Custom DNS Address</string>
+    <string name="setting_auto_update">Auto-update sources (every 15 min)</string>
+    <string name="setting_dark_theme">Dark Theme (Norix)</string>
+    <string name="section_logs">Live Service Logs &amp; Errors</string>
+    <string name="action_full_view">Full View</string>
+    <string name="action_clear_logs">Clear Logs</string>
+    <string name="empty_logs_short">No log entries recorded yet.</string>
+    <string name="title_logs_count">Logs / Debug (%1$d)</string>
+    <string name="toast_logs_copied">Logs copied</string>
+    <string name="empty_logs">No logs recorded</string>
+    <string name="action_share_report">Share Report</string>
+    <string name="share_report_chooser_title">Send Norix Diagnostic Report</string>
+    <string name="diagnostic_report_banner">Having an issue? Tap Share Report to send device info and sanitized logs for troubleshooting.</string>
+
+    <!-- Kill Switch Screen -->
+    <string name="title_kill_switch">Kill Switch Settings</string>
+    <string name="desc_kill_switch_main">If the VPN connection drops, device internet is blocked to prevent IP or DNS leaks</string>
+    <string name="ks_public_wifi_title">Block on public Wi-Fi</string>
+    <string name="ks_public_wifi_desc">Block traffic if connected to public Wi-Fi when VPN drops</string>
+    <string name="ks_notify_title">Show notification when triggered</string>
+    <string name="ks_notify_desc">Notify you whenever Kill Switch protection activates</string>
+    <string name="ks_reconnect_title">Automatic reconnect</string>
+    <string name="ks_reconnect_desc">Immediately attempt to reconnect to another valid config after a drop</string>
+    <string name="ks_boot_title">Enable on device boot</string>
+    <string name="ks_boot_desc">Automatically activate Kill Switch protection at system boot</string>
+    <string name="ks_warning_banner">Warning: While Kill Switch is enabled, if the VPN drops your internet access (including banking apps) will be paused until VPN reconnects or Kill Switch is turned off.</string>
+    <string name="label_warning">Warning</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">Norix Connection Status</string>
+    <string name="notif_channel_desc">Shows VPN tunnel status, traffic stats, and stop action</string>
+    <string name="notif_title_active">Norix VPN Active</string>
+    <string name="notif_action_stop">Disconnect</string>
+    <string name="notif_ks_alert_title">Norix Kill Switch Alert</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="tile_label">Norix VPN</string>
+
+    <!-- Exit IP & Real URL-Test -->
+    <string name="home_exit_ip_badge">Exit: %1$s • %2$s</string>
+    <string name="action_real_url_test">Real Test (204)</string>
+
+    <!-- QR Scanner & Sharing -->
+    <string name="action_scan_qr">Scan QR</string>
+    <string name="action_pick_qr_gallery">Pick from Gallery</string>
+    <string name="qr_scanner_title">Scan Config or Subscription QR</string>
+    <string name="qr_scanner_hint">Point camera at a vless/vmess/trojan/hy2/sub QR code</string>
+    <string name="qr_permission_required">Camera access is needed to scan QR codes directly. You can also import a QR image from your gallery.</string>
+    <string name="action_grant_camera">Allow Camera</string>
+    <string name="qr_toggle_flash">Toggle flash</string>
+    <string name="qr_not_found_image">No valid QR code found in the selected image.</string>
+    <string name="toast_config_copied">Config link copied</string>
+    <string name="inspect_qr_hint">Scan this QR code on another device to import</string>
+
+    <!-- Anti-DPI, Rule-Sets, Cloudflare Scanner & WARP -->
+    <string name="section_anti_dpi">Anti-DPI &amp; Cloudflare Tools</string>
+    <string name="label_fragment_profile">TLS Fragment Profile</string>
+    <string name="desc_fragment_profile">Splits TLS ClientHello packets to bypass SNI filtering</string>
+    <string name="fragment_off">Off</string>
+    <string name="fragment_balanced">Balanced</string>
+    <string name="fragment_aggressive">Aggressive</string>
+    <string name="label_iran_rulesets">Iran GeoIP &amp; GeoSite Rule-Sets</string>
+    <string name="desc_iran_rulesets">Accurate binary bypass rules for Iranian apps and banks</string>
+    <string name="rulesets_ready_status">Installed: geoip-ir (%1$d KB), geosite-ir (%2$d KB)</string>
+    <string name="rulesets_not_installed">Offline .srs rules not downloaded yet (built-in list active)</string>
+    <string name="action_update_rules">Update Rules</string>
+    <string name="label_cf_clean_ip">Cloudflare Clean IP Override</string>
+    <string name="hint_cf_clean_ip">Optional IP (e.g. 104.16.x.x) for WS/gRPC TLS configs</string>
+    <string name="action_scan_cf_ips">Scan Clean IPs</string>
+    <string name="action_clear">Clear</string>
+    <string name="cf_scanner_title">Cloudflare Clean IP Scanner</string>
+    <string name="cf_scanning_progress">Probing Cloudflare edges (%1$d / %2$d)…</string>
+    <string name="cf_scan_empty">No reachable Cloudflare IPs found on this network.</string>
+    <string name="cf_colo_label">Edge: %1$s</string>
+    <string name="label_warp_title">Free Cloudflare WARP &amp; Chaining</string>
+    <string name="action_generate_warp">Generate Free WARP</string>
+    <string name="label_warp_chain">Chain traffic through WARP</string>
+    <string name="desc_warp_chain">Routes Proxy -> WARP -> Internet for a clean Cloudflare exit IP</string>
+    <string name="desc_warp_chain_need_wg">Generate a free WARP config or add a WireGuard profile first</string>
+
+    <!-- App Updates (In-App Checker) -->
+    <string name="section_app_updates">App Updates</string>
+    <string name="label_current_version">Current Version: v%1$s (Build %2$d)</string>
+    <string name="desc_app_updates">Automatically checks your GitHub or jsDelivr version.json (direct + VPN tunnel fallback) and notifies users when a newer release is available.</string>
+    <string name="label_update_manifest_url">Update Manifest URL (version.json)</string>
+    <string name="hint_update_manifest_url">https://raw.githubusercontent.com/USER/REPO/main/version.json</string>
+    <string name="action_save_update_url">Save URL</string>
+    <string name="action_check_updates">Check for Updates</string>
+    <string name="action_copy_version_json">Copy version.json Template</string>
+    <string name="toast_version_json_copied">version.json template copied</string>
+    <string name="update_dialog_title">Update Available</string>
+    <string name="update_version_comparison">v%1$s (%2$d) → v%3$s (%4$d)</string>
+    <string name="update_changelog_label">What\'s New</string>
+    <string name="action_download_update">Download Update</string>
+    <string name="action_skip_version">Skip</string>
+    <string name="action_later">Later</string>
+
+    <!-- Hidden Managed Feed (Model 1) -->
+    <string name="section_managed_feed">Hidden Managed Feed (Model 1)</string>
+    <string name="desc_managed_feed">Syncs verified configs from your server-side Telegram bot into an invisible underlying layer. Raw links, hosts, and Telegram IDs are hidden from users.</string>
+    <string name="label_managed_feed_url">Managed Feed URL (managed_configs.json)</string>
+    <string name="hint_managed_feed_url">https://raw.githubusercontent.com/USER/REPO/main/managed-feed/managed_configs.json</string>
+    <string name="label_managed_feed_key">Encryption Key (optional)</string>
+    <string name="hint_managed_feed_key">Matches MANAGED_FEED_KEY secret if enabled</string>
+    <string name="action_sync_managed_feed">Save &amp; Sync Feed</string>
+    <string name="managed_cloud_title">Norix Smart Cloud</string>
+    <string name="managed_cloud_subtitle">Protected underlying route</string>
+
+    <!-- Errors & Permissions -->
+    <string name="err_vpn_permission_denied">VPN permission was denied by the user.</string>
+    <string name="err_no_valid_config">Please select a valid config first.</string>
+</resources>
